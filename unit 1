@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yogita Lilhare | Personal Profile</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #f3f6fb; color: #243047; }
+    main { max-width: 760px; margin: 48px auto; padding: 34px; background: white; border-radius: 16px; box-shadow: 0 8px 28px #20304a18; }
+    h1 { color: #2457a6; margin-top: 0; }
+    h2 { color: #344c70; margin-bottom: 8px; }
+    li { margin: 9px 0; }
+    .tag { display: inline-block; background: #e8f0ff; color: #2457a6; padding: 7px 12px; border-radius: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- Personal profile webpage created for Unit 1 practical -->
+    <h1>Yogita Lilhare</h1>
+    <p class="tag">BTech CSE Core</p>
+    <h2>About Me</h2>
+    <p>Hello! My name is Yogita Lilhare. I am a computer science student who is interested in learning web development, programming and new technologies. I enjoy improving my technical skills through practical projects.</p>
+    <h2>Educational Qualifications</h2>
+    <ol>
+      <li>BTech — Computer Science and Engineering (Core)</li>
+      <li>Higher Secondary Education</li>
+      <li>Secondary Education</li>
+    </ol>
+    <p>I believe that regular practice and curiosity help me learn something new every day.</p>
+    <p><b>Goal:</b> To develop useful and user-friendly applications.</p>
+    <p><i>Learning is a continuous journey.</i></p>
+    <p><u>Thank you for visiting my profile.</u></p>
+  </main>
+</body>
+</html>
