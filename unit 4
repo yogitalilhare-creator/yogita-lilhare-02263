@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+</head>
+<body>
+
+    <h1>Simple Calculator</h1>
+
+    <label>Enter First Number:</label>
+    <input type="number" id="num1">
+    <br><br>
+
+    <label>Enter Second Number:</label>
+    <input type="number" id="num2">
+    <br><br>
+
+    <button id="add">Addition (+)</button>
+    <button id="sub">Subtraction (-)</button>
+    <button id="mul">Multiplication (*)</button>
+    <button id="div">Division (/)</button>
+
+    <h2 id="result">Result: </h2>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
