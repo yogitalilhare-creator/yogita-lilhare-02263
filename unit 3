@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Student Information Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Student Information</h1>
+    <article class="student-card">
+      <div class="avatar" role="img" aria-label="Student initials YL">YL</div>
+      <div class="details">
+        <h2>Yogita Lilhare</h2>
+        <p class="course">BTech — Computer Science and Engineering (Core)</p>
+        <p><strong>ERP / Roll Number:</strong> 02263</p>
+        <p><strong>Department:</strong> Computer Science</p>
+        <p><strong>Interests:</strong> Web Development, Python and Photography</p>
+      </div>
+    </article>
+    <p class="hint">Move the pointer over the card to see the hover effect.</p>
+  </main>
+</body>
+</html>
